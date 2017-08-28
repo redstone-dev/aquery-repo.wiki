@@ -1,1 +1,2 @@
-Welcome to the aquery wiki!
+# 404 #
+## We could not find what you were looking for.
